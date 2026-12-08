@@ -24,7 +24,7 @@ The full list of 21 colours with hex codes is in [`palette/`](palette/README.md)
 
 | Folder | Contents |
 |---|---|
-| [`gtk-theme/`](gtk-theme) | Builds **Mint-Y-Dark-Jellyfish**: a copy of Mint-Y-Dark-Purple whose greys become dark purples of the same brightness, plus line-art ring window buttons |
+| [`gtk-theme/`](gtk-theme) | Builds **Mint-Y-Dark-Jellyfish**: a copy of Mint-Y-Dark-Purple whose greys become dark purples of the same brightness, plus line-art ring window buttons and a lavender glass hover for panel icons |
 | [`icons/`](icons) | Script that recolours the BeautySolar icon theme to match the palette |
 | [`cursors/`](cursors) | **CatPawLineart**, a line-art cat-paw cursor theme |
 | [`desklets/`](desklets) | Liquid-glass desklets: a **jellyfish tank** and a **system monitor** |
@@ -47,7 +47,17 @@ The installer prompts for each component separately, so any combination can be i
 
 - Linux Mint with Cinnamon (tested on Mint 22.3 / Cinnamon 6.6)
 - [BeautySolar icons](https://www.gnome-look.org/p/2037657) in `~/.icons` (for the icon part)
-- [Blur Cinnamon](https://cinnamon-spices.linuxmint.com/extensions/view/104) (optional) for the blurred glass effect behind the desklets, menu and panel
+- [Blur Cinnamon](https://cinnamon-spices.linuxmint.com/extensions/view/104) (optional) for the glass effect, see [Glass effect](#glass-effect-optional)
+
+## Glass effect (optional)
+
+The blurred glass behind the menu, panels and desklets comes from the [Blur Cinnamon](https://cinnamon-spices.linuxmint.com/extensions/view/104) extension. It is not part of the installer, as it is installed and configured through Cinnamon itself:
+
+1. Open **System Settings › Extensions › Download**, search for **Blur Cinnamon** and install it.
+2. In the **Manage** tab, select Blur Cinnamon and click **+** to enable it.
+3. Click the **⚙** button to configure it. The screenshots use the **Liquid Glass** blur type for the menu and desklets.
+
+The panels in the screenshots use their own, separate transparency and blur settings. These are a matter of preference and can be adjusted freely in the extension's **Panels** settings. To keep the panels transparent when a window is maximised, untick **Restore theme settings when a window is maximized**.
 
 ## Undo
 

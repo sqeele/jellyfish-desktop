@@ -22,8 +22,8 @@ if ask "Jellyfish wallpaper (photo by Jiayu Chan on Unsplash)?"; then
 fi
 
 line "GTK theme"
-if ask "Purple windows + line-art ring window buttons (Mint-Y-Dark-Jellyfish)?"; then
-  python3 gtk-theme/make-jellyfish-theme.py
+if ask "Purple windows, panels and line-art ring window buttons (Mint-Y-Dark-Jellyfish)?"; then
+  python3 gtk-theme/make-jellyfish-theme.py --desktop
   echo "Press Alt+F2, type r and press Enter to reload Cinnamon and apply the title bar changes."
 fi
 
@@ -66,3 +66,4 @@ if ask "Spotify theme (via Spicetify)?"; then bash spotify/jellyfish-spotify.sh;
 
 echo
 echo "Installation complete."
+echo "Optional: install the Blur Cinnamon extension for the glass effect (see the Glass effect section in README.md)."

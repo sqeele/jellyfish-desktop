@@ -5,7 +5,8 @@ become dark purples of the same brightness. The original theme in
 
 Run:   python3 make-jellyfish-theme.py              (build + switch Applications theme
                                                      and title bars, ring buttons)
-       python3 make-jellyfish-theme.py --desktop    (also switch the Desktop theme)
+       python3 make-jellyfish-theme.py --desktop    (also switch the Desktop theme:
+                                                     purple panels and menus, lavender glass hover)
        python3 make-jellyfish-theme.py --no-buttons (keep the original window buttons)
 Undo:  the script prints the exact undo commands at the end.
 """
@@ -146,6 +147,27 @@ def gtk_button_css(btn, maximized_prefix, imgdir, muffin=False):
 GTK3_BTN = ["headerbar button.titlebutton.{f}", ".titlebar button.titlebutton.{f}"]
 GTK4_BTN = ["windowcontrols button.{f}", "windowcontrols > button.{f}"]
 
+PANEL_HOVER_CSS = """
+/* jellyfish: lavender glass behind hovered and focused panel items */
+.applet-box:hover, .applet-box:checked,
+.window-list-item-box:hover, .window-list-item-box:groupFocus,
+.window-list-item-box:active, .window-list-item-box:checked,
+.window-list-item-box:focus, .window-list-item-box:running,
+.grouped-window-list-item-box:hover, .grouped-window-list-item-box:focus {
+  background-color: rgba(200, 180, 255, 0.16);
+  background-image: none;
+  box-shadow: inset 0 0 0 1px rgba(200, 180, 255, 0.28);
+  border-radius: 6px; }
+"""
+
+def add_panel_hover(theme):
+    css = os.path.join(theme, "cinnamon", "cinnamon.css")
+    if not os.path.isfile(css):
+        return False
+    with open(css, "a", encoding="utf-8") as f:
+        f.write(PANEL_HOVER_CSS)
+    return True
+
 def add_gtk_buttons(theme):
     for sub, btn in (("gtk-3.0", GTK3_BTN), ("gtk-4.0", GTK4_BTN),
                      ("libadwaita-1.5", GTK4_BTN), ("libadwaita-1.7", GTK4_BTN)):
@@ -257,6 +279,8 @@ def main():
     t = open(idx).read()
     wm_src_name = (re.search(r"^MetacityTheme=(.*)$", t, re.M) or [None, "Mint-Y"])[1].strip()
 
+    add_panel_hover(DST)
+
     buttons = "--no-buttons" not in sys.argv
     wm_done = False
     if buttons:
@@ -305,6 +329,8 @@ def main():
     print("  gsettings set org.cinnamon.desktop.interface gtk-theme 'Mint-Y-Dark-Purple'")
     if wm_done:
         print("  gsettings set org.cinnamon.desktop.wm.preferences theme '%s'" % prev_wm)
+    if "--desktop" in sys.argv:
+        print("  gsettings set org.cinnamon.theme name 'Mint-Y-Dark-Purple'")
     print("  rm -rf %s" % DST)
 
 if __name__ == "__main__":
