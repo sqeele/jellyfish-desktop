@@ -1,0 +1,92 @@
+{
+    "head-look": {
+        "type": "header",
+        "description": "Look"
+    },
+    "width": {
+        "type": "spinbutton",
+        "default": 320,
+        "min": 160,
+        "max": 1200,
+        "step": 10,
+        "units": "px",
+        "description": "Tank width"
+    },
+    "height": {
+        "type": "spinbutton",
+        "default": 220,
+        "min": 120,
+        "max": 900,
+        "step": 10,
+        "units": "px",
+        "description": "Tank height"
+    },
+    "glass-opacity": {
+        "type": "scale",
+        "default": 0.45,
+        "min": 0.0,
+        "max": 1.0,
+        "step": 0.05,
+        "description": "Glass tint (0 = clear glass, 1 = dark glass)"
+    },
+    "jelly-color": {
+        "type": "colorchooser",
+        "default": "rgb(200,180,255)",
+        "description": "Jellyfish colour"
+    },
+    "head-life": {
+        "type": "header",
+        "description": "Tank life"
+    },
+    "jelly-count": {
+        "type": "spinbutton",
+        "default": 5,
+        "min": 1,
+        "max": 15,
+        "step": 1,
+        "units": "",
+        "description": "Number of jellyfish"
+    },
+    "jelly-size": {
+        "type": "scale",
+        "default": 1.0,
+        "min": 0.4,
+        "max": 3.0,
+        "step": 0.1,
+        "description": "Jellyfish size"
+    },
+    "auto-size": {
+        "type": "switch",
+        "default": true,
+        "description": "Make jellyfish (and bubbles) bigger in a bigger tank"
+    },
+    "speed": {
+        "type": "scale",
+        "default": 1.0,
+        "min": 0.2,
+        "max": 3.0,
+        "step": 0.1,
+        "description": "Swimming speed"
+    },
+    "fps": {
+        "type": "combobox",
+        "default": 20,
+        "description": "Animation smoothness (lower = lighter on the battery)",
+        "options": {
+            "Very light (10 fps)": 10,
+            "Light (15 fps)": 15,
+            "Balanced (20 fps)": 20,
+            "Smooth (30 fps)": 30
+        }
+    },
+    "bubbles": {
+        "type": "switch",
+        "default": true,
+        "description": "Bubbles"
+    },
+    "seaweed": {
+        "type": "switch",
+        "default": true,
+        "description": "Seaweed"
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "uuid": "jellyfish-tank@jellyfish-desktop",
+    "name": "Jellyfish Tank",
+    "description": "A see-through purple tank with drifting jellyfish, bubbles and seaweed. Click the glass to tap it.",
+    "version": "1.6",
+    "max-instances": 3,
+    "prevent-decorations": true
+}

@@ -1,0 +1,18 @@
+{
+    "head-look": { "type": "header", "description": "Look" },
+    "width": { "type": "spinbutton", "default": 320, "min": 200, "max": 1000, "step": 10, "units": "px", "description": "Width" },
+    "height": { "type": "spinbutton", "default": 440, "min": 160, "max": 1200, "step": 10, "units": "px", "description": "Height" },
+    "glass-opacity": { "type": "scale", "default": 0.45, "min": 0.0, "max": 1.0, "step": 0.05, "description": "Glass tint (0 = clear glass, 1 = dark)" },
+    "accent-color": { "type": "colorchooser", "default": "rgb(200,180,255)", "description": "Bar colour" },
+    "head-show": { "type": "header", "description": "What to show" },
+    "show-clock": { "type": "switch", "default": true, "description": "Clock and date" },
+    "clock-24h": { "type": "switch", "default": true, "description": "24-hour clock", "dependency": "show-clock" },
+    "show-cpu": { "type": "switch", "default": true, "description": "CPU" },
+    "show-memory": { "type": "switch", "default": true, "description": "Memory" },
+    "show-battery": { "type": "switch", "default": true, "description": "Battery" },
+    "show-disk": { "type": "switch", "default": true, "description": "Disk" },
+    "show-temp": { "type": "switch", "default": true, "description": "Temperature" },
+    "show-network": { "type": "switch", "default": true, "description": "Network speed and uptime" },
+    "head-speed": { "type": "header", "description": "Updates" },
+    "interval": { "type": "spinbutton", "default": 2, "min": 1, "max": 10, "step": 1, "units": "seconds", "description": "Update every" }
+}

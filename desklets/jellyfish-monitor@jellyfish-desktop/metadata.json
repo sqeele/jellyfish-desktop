@@ -1,0 +1,8 @@
+{
+    "uuid": "jellyfish-monitor@jellyfish-desktop",
+    "name": "Jellyfish Monitor",
+    "description": "Clock, CPU, memory, battery, disk, temperature and network in see-through purple glass.",
+    "version": "1.0",
+    "max-instances": 3,
+    "prevent-decorations": true
+}

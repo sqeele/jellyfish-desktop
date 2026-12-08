@@ -1,0 +1,23 @@
+/* Jellyfish for Spotify - colours come from color.ini.
+   Kept small on purpose so Spotify updates don't break it. */
+
+::selection { background-color: rgba(200, 180, 255, 0.35); }
+
+/* soft lavender scrollbars */
+::-webkit-scrollbar-thumb,
+.os-scrollbar-handle {
+  background-color: rgba(200, 180, 255, 0.22) !important;
+  border-radius: 8px !important;
+}
+::-webkit-scrollbar-thumb:hover,
+.os-scrollbar-handle:hover {
+  background-color: rgba(200, 180, 255, 0.4) !important;
+}
+
+/* dark play/pause symbol on the lavender buttons */
+.encore-bright-accent-set,
+button[data-testid="play-button"] span,
+.main-playButton-PlayButton {
+  --text-base: #1B1240 !important;
+  color: #1B1240 !important;
+}

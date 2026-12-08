@@ -1,0 +1,29 @@
+{
+  "depths": {
+    "abyss": "#0B0616",
+    "deep-sea": "#140A26",
+    "night-tide": "#1B1529",
+    "trench": "#241E36",
+    "reef": "#2E2545",
+    "current": "#3A2F57"
+  },
+  "glow": {
+    "dusk": "#5A4F88",
+    "glow": "#6E56E6",
+    "ultraviolet": "#7452FF",
+    "orchid": "#8C5DD9",
+    "bloom": "#C172FF",
+    "jelly": "#C8B4FF",
+    "tentacle": "#CFC2FF",
+    "foam": "#E6DEFF",
+    "pearl": "#F4F0FF"
+  },
+  "accents": {
+    "periwinkle": "#8C9EFF",
+    "sea-glass": "#8EF2C8",
+    "ice": "#BDF2FF",
+    "sand": "#FFDE94",
+    "coral": "#FFA6C4",
+    "anemone": "#FF6E9C"
+  }
+}

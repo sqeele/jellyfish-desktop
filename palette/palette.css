@@ -1,0 +1,30 @@
+:root {
+  /* jellyfish palette */
+
+  /* depths */
+  --jelly-abyss: #0B0616;
+  --jelly-deep-sea: #140A26;
+  --jelly-night-tide: #1B1529;
+  --jelly-trench: #241E36;
+  --jelly-reef: #2E2545;
+  --jelly-current: #3A2F57;
+
+  /* glow */
+  --jelly-dusk: #5A4F88;
+  --jelly-glow: #6E56E6;
+  --jelly-ultraviolet: #7452FF;
+  --jelly-orchid: #8C5DD9;
+  --jelly-bloom: #C172FF;
+  --jelly-jelly: #C8B4FF;
+  --jelly-tentacle: #CFC2FF;
+  --jelly-foam: #E6DEFF;
+  --jelly-pearl: #F4F0FF;
+
+  /* accents */
+  --jelly-periwinkle: #8C9EFF;
+  --jelly-sea-glass: #8EF2C8;
+  --jelly-ice: #BDF2FF;
+  --jelly-sand: #FFDE94;
+  --jelly-coral: #FFA6C4;
+  --jelly-anemone: #FF6E9C;
+}
