@@ -59,6 +59,8 @@ The blurred glass behind the menu, panels and desklets comes from the [Blur Cinn
 
 The panels in the screenshots use their own, separate transparency and blur settings. These are a matter of preference and can be adjusted freely in the extension's **Panels** settings. To keep the panels transparent when a window is maximised, untick **Restore theme settings when a window is maximized**.
 
+The lavender glass square behind hovered and open panel icons comes from the theme, not from Blur Cinnamon. For it to show, leave **Dim the background of hovered panel applets** switched off in the extension's **Panels** settings, as that option draws its own darker square on top.
+
 ## Undo
 
 No original files are overwritten. Each script either creates a backup or prints the command needed to revert it.
